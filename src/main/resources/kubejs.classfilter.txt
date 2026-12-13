@@ -1,0 +1,2 @@
++com.hp.relicsjs.
++it.hurts.sskirillss.relics.
